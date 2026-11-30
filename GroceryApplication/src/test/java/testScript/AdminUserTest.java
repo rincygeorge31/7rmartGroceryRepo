@@ -15,10 +15,14 @@ import utilities.RandomDataUtility;
 
 public class AdminUserTest extends Base {
 	
+	HomePage home;
+	AdminUserPage adminPage;
+	
 @Test(description="Admin is able to add new admin user")
 	
 	public void addNewUser() throws IOException {
-
+	
+        
 		LoginPage loginPage = new LoginPage(driver);
 		
 		RandomDataUtility rd= new RandomDataUtility();
@@ -26,23 +30,16 @@ public class AdminUserTest extends Base {
 		String loginUsername = ExcelUtility.readStringData(0, 0, "loginData");
 		String loginPassword = ExcelUtility.readStringData(0, 1, "loginData");
 
-		loginPage.enterUsername(loginUsername);
-		loginPage.enterPassword(loginPassword);
-		loginPage.enterSubmit();
+		loginPage.enterUsername(loginUsername).enterPassword(loginPassword);
+		home=loginPage.enterSubmit();
+		adminPage= home.clickMoreInfo();
 		
-		HomePage home = new HomePage(driver);
-		home.clickMoreInfo();
 		
-		AdminUserPage adminPage = new AdminUserPage(driver);
         String adminUsername=rd.generateRandomUsername();
         String adminPassword=rd.generateRandomPassword();
         
         
-        adminPage.clickNewUser();
-        adminPage.enterUsername(adminUsername);
-        adminPage.enterPassword(adminPassword);
-        adminPage.enterUserType();
-        adminPage.enterSave();
+        adminPage.clickNewUser().enterUsername(adminUsername).enterPassword(adminPassword).enterUserType().enterSave();
         
         Boolean displayedStaus = adminPage.alertBoxDisplayed();
         Assert.assertTrue(displayedStaus,Constant.ERROR_MESSAGE_FOR_USER);
@@ -59,21 +56,14 @@ public class AdminUserTest extends Base {
 		String loginUsername = ExcelUtility.readStringData(0, 0, "loginData");
 		String loginPassword = ExcelUtility.readStringData(0, 1, "loginData");
 
-		loginPage.enterUsername(loginUsername);
-		loginPage.enterPassword(loginPassword);
-		loginPage.enterSubmit();
+		loginPage.enterUsername(loginUsername).enterPassword(loginPassword);
+		home=loginPage.enterSubmit();
+		adminPage= home.clickMoreInfo();
 		
-		HomePage home = new HomePage(driver);
-		home.clickMoreInfo();
-		AdminUserPage adminPage = new AdminUserPage(driver);
+		String searchUsername=ExcelUtility.readStringData(0, 0, "UserData");
 		
-        String searchUsername=ExcelUtility.readStringData(0, 0, "UserData");
         
-        adminPage.clickSearch();
-        adminPage.enterSearchUsername(searchUsername);
-        adminPage.enterSearchType();
-        adminPage.enterSearchButton();
-        
+        adminPage.clickSearch().enterSearchUsername(searchUsername).enterSearchType().enterSearchButton();       
         
         String actualSearchResult = adminPage.getSearchResult();
         

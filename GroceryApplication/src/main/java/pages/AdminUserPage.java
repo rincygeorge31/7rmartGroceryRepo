@@ -4,7 +4,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
-import org.openqa.selenium.support.ui.Select;
+
 
 import utilities.PageUtility;
 
@@ -35,49 +35,55 @@ public class AdminUserPage {
 			//table 
 			@FindBy(xpath="//table[@class='table table-bordered table-hover table-sm']/tbody/tr[1]/td[1]")WebElement searchresult;
 			
-			 public void clickNewUser() {
+			 public AdminUserPage clickNewUser() {
 				 newUser.click();
+				 return this;
 					
 				}
-			 public void enterUsername(String adminUsername) {
+			 public AdminUserPage enterUsername(String adminUsername) {
 				 username.sendKeys(adminUsername);
+				 return this;
 					
 				}
-			 public void enterPassword(String adminPassword) {
+			 public AdminUserPage enterPassword(String adminPassword) {
 				 password.sendKeys(adminPassword);
+				 return this;
 					
 				}
 			 
-			 public void enterUserType() {
-					/*
-					 * Select sc = new Select(userType); sc.selectByValue("staff");
-					 */
+			 public AdminUserPage enterUserType() {
 				 pageutilityref.selectDragDropWithValue(userType, "staff");
+				 return this;
 			 }
 			 
-			 public void enterSave() {
+			 public AdminUserPage enterSave() {
 				 save.click();
+				 return this;
 					
 				} 
 			 
-			 public void clickSearch() {
+			 public AdminUserPage clickSearch() {
 				 search.click();
+				 return this;
 				 
 			 }
-			 public void enterSearchUsername(String searchUname) {
+			 public AdminUserPage enterSearchUsername(String searchUname) {
 				 searchUsername.sendKeys(searchUname);
+				 return this;
 			 }
 			 
-			 public void enterSearchType() {
+			 public AdminUserPage enterSearchType() {
 					/*
 					 * Select sc = new Select(searchUserType); sc.selectByValue("staff");
 					 */
-				 pageutilityref.selectDragDropWithValue(userType, "staff");
+				 pageutilityref.selectDragDropWithValue(searchUserType, "staff");
+				 return this;
 				 
 			 }
 			 
-			 public void enterSearchButton() {
+			 public AdminUserPage enterSearchButton() {
 				 searchButton.click();
+				 return this;
 			 }
 			 
 			 public Boolean alertBoxDisplayed() {

@@ -7,7 +7,10 @@
 	<parameter name="browsers" value="Chrome"></parameter>
 	<test thread-count="5" name="Test">
 		<classes>
-			<class name="testScript.LoginTest">
+			<class name="testScript.DeliveryBoyTest">
+			<methods>
+			 <include name="addNewDeliverBoyDetails"></include> 
+			</methods>
 			</class>
 		</classes>
 	</test> <!--

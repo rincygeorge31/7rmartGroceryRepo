@@ -1,13 +1,17 @@
 package pages;
 
+
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
+import utilities.PageUtility;
+
 public class DeliveryboyPage {
 	public WebDriver driver;
+	PageUtility pageutilityref = new PageUtility();
 
 	public DeliveryboyPage(WebDriver driver) {
 		this.driver = driver;
@@ -22,7 +26,7 @@ public class DeliveryboyPage {
 	@FindBy(id = "address")WebElement deliveryboyAddress;
 	@FindBy(id = "username")WebElement deliveryboyUsername;
 	@FindBy(id = "password")WebElement deliveryboyPassword;
-	@FindBy(xpath = "//button[@name='create']")WebElement deliverySaveButton;
+	@FindBy(xpath = "//button[@class='btn btn-danger']")WebElement deliverySaveButton;
 	@FindBy(xpath = "//div[@class='alert alert-success alert-dismissible']")WebElement deliveryBoyAlert;
 
 	@FindBy(xpath = "//a[text()=' Search']")WebElement deliverysearch;
@@ -32,51 +36,50 @@ public class DeliveryboyPage {
 	@FindBy(xpath = "//button[@name='Search']")WebElement deliveryboySearchButton;
 	@FindBy(xpath = "//table[@class='table table-bordered table-hover table-sm']/tbody/tr[1]/td[1]")WebElement deliveryboySearchresult;
 	
-	public void clickNewDeliveryboy() {
+	public DeliveryboyPage clickNewDeliveryboy() {
 		newDeliveryboy.click();
+		return this;
 
 	}
 
-	public void enterDeliveryboyName(String deliveryBoyName) {
+	public DeliveryboyPage enterDeliveryboyName(String deliveryBoyName) {
 		deliveryboyName.sendKeys(deliveryBoyName);
+		return this;
 
 	}
 
-	public void enterDeliveryboyEmail(String deliveryBoyEmail) {
+	public DeliveryboyPage enterDeliveryboyEmail(String deliveryBoyEmail) {
 		deliveryboyEmail.sendKeys(deliveryBoyEmail);
+		return this;
 
 	}
 
-	public void enterDeliveryboyPhonenumber(String deliveryBoyPhoneNumber) {
+	public DeliveryboyPage enterDeliveryboyPhonenumber(String deliveryBoyPhoneNumber) {
 		deliveryboyPhone.sendKeys(deliveryBoyPhoneNumber);
-
+		return this;
 	}
 
-	public void enterDeliveryboyAddress(String deliveryBoyAddress) {
+	public DeliveryboyPage enterDeliveryboyAddress(String deliveryBoyAddress) {
 		deliveryboyAddress.sendKeys(deliveryBoyAddress);
-
+		return this;
 	}
 
-	public void enterDeliveryboyUsername(String deliveryBoyUsername) {
+	public DeliveryboyPage enterDeliveryboyUsername(String deliveryBoyUsername) {
 		deliveryboyUsername.sendKeys(deliveryBoyUsername);
-
+		return this;
 	}
 
-	public void enterDeliveryboyPassword(String deliveryBoyPassword) {
+	public DeliveryboyPage enterDeliveryboyPassword(String deliveryBoyPassword) {
 		deliveryboyPassword.sendKeys(deliveryBoyPassword);
-
+		return this;
 	}
 
-	public void clickSave() {
-		deliverySaveButton.click();
 
-	}
-
-	public void scrollToSave() {
-		JavascriptExecutor js = (JavascriptExecutor) driver;
-		js.executeScript("arguments[0].click();", deliverySaveButton);
-
-		js.executeScript("window.scrollBy(0,350)", "");
+	public DeliveryboyPage saveButton() {
+		
+		pageutilityref.scrollToSave(deliverySaveButton);
+		return this;
+		
 	}
 
 	public Boolean alertBoxDisplayed() {
@@ -84,25 +87,30 @@ public class DeliveryboyPage {
 
 	}
 
-	public void clickDeliveryboySearch() {
+	public DeliveryboyPage clickDeliveryboySearch() {
 		deliverysearch.click();
+		return this;
 
 	}
 
-	public void enterSearchDeliveryBoyName(String deliveryboySearchName) {
+	public DeliveryboyPage enterSearchDeliveryBoyName(String deliveryboySearchName) {
 		searchDeliveryboyName.sendKeys(deliveryboySearchName);
+		return this;
 	}
 
-	public void enterSearchDeliveryBoyEmail(String deliveryboySearchEmail) {
+	public DeliveryboyPage enterSearchDeliveryBoyEmail(String deliveryboySearchEmail) {
 		searchDeliveryboyEmail.sendKeys(deliveryboySearchEmail);
+		return this;
 	}
 
-	public void enterSearchDeliveryBoyPhoneNumber(String deliveryboySearchPhone) {
+	public DeliveryboyPage enterSearchDeliveryBoyPhoneNumber(String deliveryboySearchPhone) {
 		searchDeliveryboyPhonenumber.sendKeys(deliveryboySearchPhone);
+		return this;
 	}
 
-	public void enterSearchButton() {
+	public DeliveryboyPage enterSearchButton() {
 		deliveryboySearchButton.click();
+		return this;
 	}
 
 	public String getSearchResult() {

@@ -35,13 +35,15 @@ public class HomePage {
 
 	}
 
-	public void clickMoreInfo() {
+	public  AdminUserPage clickMoreInfo() {
 		moreInfoAdmin.click();
+		return new AdminUserPage(driver);
 
 	}
 
-	public void clickmanageDeliveryMoreInfo() {
+	public DeliveryboyPage clickmanageDeliveryMoreInfo() {
 		manageDeliveryMoreInfo.click();
+		return new DeliveryboyPage(driver);
 
 	}
 	

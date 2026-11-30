@@ -1,7 +1,5 @@
 package utilities;
 
-
-import org.openqa.selenium.Alert;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -36,17 +34,11 @@ public class PageUtility {
 
 	}
 
-	// javscript excutor methods
-	public void scrollToSave(WebElement element, String value) {
-		JavascriptExecutor js = (JavascriptExecutor) driver;
-
-		js.executeScript("window.scrollBy(0,350)", "");
-		js.executeScript("arguments[0].click();", element);
-	}
-
-	public void clickFunction(WebElement element, String value) {
-		JavascriptExecutor js = (JavascriptExecutor) driver;
-		js.executeScript("arguments[0].click();", element);
+	
+	public void scrollToSave(WebElement element) {
+	JavascriptExecutor js = (JavascriptExecutor) driver;
+    js.executeScript("window.scrollBy(0,350)");
+    js.executeScript("arguments[0].click();", element);
 	}
 
 	// mouse actions

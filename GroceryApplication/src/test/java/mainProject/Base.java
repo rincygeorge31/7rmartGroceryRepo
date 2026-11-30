@@ -52,7 +52,7 @@ public class Base {
 			ScreenshotUtility screenshotutility=new ScreenshotUtility();
 			screenshotutility.getScreenshot(driver, itestresult.getName());
 		}
-		 driver.close();
+		 //driver.close();
 		//driver.quit();
 	}
 }

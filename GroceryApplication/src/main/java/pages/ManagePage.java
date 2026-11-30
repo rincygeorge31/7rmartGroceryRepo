@@ -32,33 +32,39 @@ public class ManagePage {
 	//table finding 
 	@FindBy(xpath = "//table[@class='table table-bordered table-hover table-sm']/tbody/tr/td")WebElement pageDetails;
 	
-	public void clickAddNewPage() {
+	public ManagePage clickAddNewPage() {
 		addNewPage.click();
+		return this;
 		
 	}
 	
-	public void enterTitle(String titleName) {
+	public ManagePage enterTitle(String titleName) {
 		pageTitle.sendKeys(titleName);
+		return this;
 	}
 	
-	public void enterDescription(String pageDescription) {
+	public ManagePage enterDescription(String pageDescription) {
 		newpageDescription.sendKeys(pageDescription);
+		return this;
 	}
 	
-	public void enterPage(String page) {
+	public ManagePage enterPage(String page) {
 		newPage.sendKeys(page);
+		return this;
 	}
 	
-	public void enterImage(String image) {
+	public ManagePage enterImage(String image) {
 		imageFile.sendKeys(image);
+		return this;
 	}
 	
 	
-	public void scrollToSave() {
+	public ManagePage scrollToSave() {
 		JavascriptExecutor js = (JavascriptExecutor) driver;
 
 		// js.executeScript("window.scrollBy(0,350)", "");
 		js.executeScript("arguments[0].click();", saveButton);
+		return this;
 	}
 
 	public String getURL() {
@@ -68,17 +74,20 @@ public class ManagePage {
 	}
 	
 	
-	public void clickSearch() {
+	public ManagePage clickSearch() {
 		search.click();
+		return this;
 		
 	}
 	
-	public void enterSearchTitle(String searchTitles) {
+	public ManagePage enterSearchTitle(String searchTitles) {
 		searchTitle.sendKeys(searchTitles);
+		return this;
 	}
 	
-	public void clickSearchButton() {
+	public ManagePage clickSearchButton() {
 		searchButton.click();
+		return this;
 		
 	}
 

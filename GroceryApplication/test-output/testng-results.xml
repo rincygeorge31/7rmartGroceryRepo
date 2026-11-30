@@ -2,12 +2,15 @@
 <testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-30T16:49:15 IST" name="Suite" finished-at="2026-11-30T16:49:23 IST" duration-ms="8222">
+  <suite started-at="2026-11-30T17:32:18 IST" name="Suite" finished-at="2026-11-30T17:32:22 IST" duration-ms="4442">
     <groups>
+      <group name="smoke">
+        <method signature="LoginTest.validCredentials()[pri:1, instance:testScript.LoginTest@4ee203eb]" name="validCredentials" class="testScript.LoginTest"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-11-30T16:49:15 IST" name="Test" finished-at="2026-11-30T16:49:23 IST" duration-ms="8222">
-      <class name="testScript.DeliveryBoyTest">
-        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.DeliveryBoyTest@6d5620ce]" started-at="2026-11-30T16:49:15 IST" name="initialiseBrowser" finished-at="2026-11-30T16:49:19 IST" duration-ms="3538" status="PASS">
+    <test started-at="2026-11-30T17:32:18 IST" name="Test" finished-at="2026-11-30T17:32:22 IST" duration-ms="4442">
+      <class name="testScript.LoginTest">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@4ee203eb]" started-at="2026-11-30T17:32:18 IST" name="initialiseBrowser" finished-at="2026-11-30T17:32:21 IST" duration-ms="2834" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,16 +21,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialiseBrowser -->
-        <test-method signature="addNewDeliverBoyDetails()[pri:0, instance:testScript.DeliveryBoyTest@6d5620ce]" started-at="2026-11-30T16:49:19 IST" name="addNewDeliverBoyDetails" description="Admin is adding new delivery user details" finished-at="2026-11-30T16:49:23 IST" duration-ms="4363" status="FAIL">
+        <test-method signature="validCredentials()[pri:1, instance:testScript.LoginTest@4ee203eb]" started-at="2026-11-30T17:32:21 IST" name="validCredentials" description="User is trying to login with valid credentials" finished-at="2026-11-30T17:32:22 IST" duration-ms="1335" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "js" is null]]>
+              <![CDATA[Cannot invoke "org.apache.poi.xssf.usermodel.XSSFRow.getCell(int)" because "r" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "js" is null
-at utilities.PageUtility.scrollToSave(PageUtility.java:40)
-at pages.DeliveryboyPage.saveButton(DeliveryboyPage.java:80)
-at testScript.DeliveryBoyTest.addNewDeliverBoyDetails(DeliveryBoyTest.java:43)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.apache.poi.xssf.usermodel.XSSFRow.getCell(int)" because "r" is null
+at utilities.ExcelUtility.readStringData(ExcelUtility.java:27)
+at testScript.LoginTest.validCredentials(LoginTest.java:26)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -59,19 +61,19 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- addNewDeliverBoyDetails -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.DeliveryBoyTest@6d5620ce]" started-at="2026-11-30T16:49:23 IST" name="closeBrowser" finished-at="2026-11-30T16:49:23 IST" duration-ms="246" status="PASS">
+        </test-method> <!-- validCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@4ee203eb]" started-at="2026-11-30T17:32:22 IST" name="closeBrowser" finished-at="2026-11-30T17:32:22 IST" duration-ms="192" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=addNewDeliverBoyDetails status=FAILURE method=DeliveryBoyTest.addNewDeliverBoyDetails()[pri:0, instance:testScript.DeliveryBoyTest@6d5620ce] output={null}]]]>
+                <![CDATA[[TestResult name=validCredentials status=FAILURE method=LoginTest.validCredentials()[pri:1, instance:testScript.LoginTest@4ee203eb] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-      </class> <!-- testScript.DeliveryBoyTest -->
+      </class> <!-- testScript.LoginTest -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

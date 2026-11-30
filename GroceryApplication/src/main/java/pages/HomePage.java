@@ -47,8 +47,9 @@ public class HomePage {
 
 	}
 	
-	public void clickmanagPageMoreInfo() {
+	public ManagePage clickmanagPageMoreInfo() {
 		managPageMoreInfo.click();
+		return new ManagePage(driver);
 	}
 	
 	 public String getName() {

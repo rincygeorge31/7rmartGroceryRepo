@@ -13,7 +13,8 @@ import pages.LoginPage;
 import utilities.ExcelUtility;
 
 public class ManagePagesTest extends Base {
-	
+	HomePage home;
+	ManagePage lp;
 	@Test
 	public void addNewManagePage() throws IOException {
 		
@@ -23,25 +24,20 @@ public class ManagePagesTest extends Base {
 		String loginUsername= ExcelUtility.readStringData(0, 0, "loginData");
 		String loginPassword = ExcelUtility.readStringData(0, 1, "loginData");
 		
-		loginPage.enterUsername(loginUsername);
-		loginPage.enterPassword(loginPassword);
-		loginPage.enterSubmit();
+		loginPage.enterUsername(loginUsername).enterPassword(loginPassword);
 		
-		HomePage home = new HomePage(driver);
-		home.clickmanagPageMoreInfo();
 		
-		ManagePage lp = new ManagePage(driver);
-		lp.clickAddNewPage();
+		home = loginPage.enterSubmit();
+		
+		
+		lp = home.clickmanagPageMoreInfo();
 		
 		String title = ExcelUtility.readStringData(0, 0, "managePage");
 		String description = ExcelUtility.readStringData(0, 1, "managePage");
 		String page = ExcelUtility.readStringData(0, 2, "managePage");
 		String image= "C:\\Users\\HP\\eclipse-workspace\\GroceryApplication\\src\\test\\resources\\image1.jpg";
-		lp.enterTitle(title);
-		lp.enterDescription(description);
-		lp.enterImage(image);
-		lp.enterPage(page);
-		lp.scrollToSave();
+		
+		lp.clickAddNewPage().enterTitle(title).enterDescription(description).enterImage(image).enterPage(page).scrollToSave();
 		String actualbrowsertitle = lp.getURL();
 		String expectedtitle="https://groceryapp.uniqassosiates.com/admin/page/add";
 		Assert.assertEquals(actualbrowsertitle,expectedtitle, Constant.ERROR_MESSAGE_FOR_MANAGE_PAGE);
@@ -59,19 +55,15 @@ public class ManagePagesTest extends Base {
 			String loginUsername= ExcelUtility.readStringData(0, 0, "loginData");
 			String loginPassword = ExcelUtility.readStringData(0, 1, "loginData");
 			
-			loginPage.enterUsername(loginUsername);
-			loginPage.enterPassword(loginPassword);
-			loginPage.enterSubmit();
+			loginPage.enterUsername(loginUsername).enterPassword(loginPassword);
 			
-			HomePage home = new HomePage(driver);
-			home.clickmanagPageMoreInfo();
+			home = loginPage.enterSubmit();
+			
 			
 			String title = ExcelUtility.readStringData(0, 0, "managePage");
 			
-			ManagePage lp = new ManagePage(driver);
-			lp.clickSearch();
-			lp.enterSearchTitle(title);
-			lp.clickSearchButton();
+			lp = home.clickmanagPageMoreInfo();
+			lp.clickSearch().enterSearchTitle(title).clickSearchButton();
 		    
 			String actualdetails= lp.getDetails();
 			

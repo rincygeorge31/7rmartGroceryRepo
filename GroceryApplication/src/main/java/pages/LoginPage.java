@@ -47,7 +47,6 @@ public class LoginPage {
 		 
 	 }
 	 public boolean verifyWhetherDashboardDisplayed() {
-		// TODO Auto-generated method stub
 		return dashboard.isDisplayed();
 	 }
 	

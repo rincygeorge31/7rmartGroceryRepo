@@ -1,4 +1,4 @@
-package testScript;
+ package testScript;
 
 
 
@@ -31,7 +31,7 @@ public class LoginTest extends Base{
 		home=loginPage.enterSubmit();
 		
 		boolean dashboardDisplay = loginPage.verifyWhetherDashboardDisplayed();
-		Assert.assertTrue(dashboardDisplay, Constant.ERROR_MESSAGE1);
+		Assert.assertTrue(dashboardDisplay, Constant.ERROR_MESSAGE_FOR_VALID_CREDENTIAL);
 		
 		
 	}
@@ -49,13 +49,13 @@ public class LoginTest extends Base{
 			String actualName =  loginPage.getName() ;
 			String expectedName = "7rmart supermarket";
 			
-			Assert.assertEquals(actualName, expectedName, "User is able to login with invalid credentials");
+			Assert.assertEquals(actualName, expectedName, Constant.ERROR_MESSAGE_FOR_INVALID_CREDENTIAL);
 			
 			
 			
 	}
 	
-	@Test(priority=3,description="User is trying to login with invalid username",dataProvider = "LoginData")
+	@Test(priority=3,description="User is trying to login with invalid username",retryAnalyzer=retry.Retry.class)
 	public void invalidusernameCredentials(String loginUsername, String loginPassword) throws IOException {
 		
 		LoginPage loginPage = new LoginPage(driver);
@@ -69,12 +69,12 @@ public class LoginTest extends Base{
 		String actualName =  loginPage.getName() ;
 		String expectedName = "7rmart supermarket";
 		
-		Assert.assertEquals(actualName, expectedName, "User is able to login with invalid username");
+		Assert.assertEquals(actualName, expectedName, Constant.ERROR_MESSAGE_FOR_INVALID_USERNAME_CREDENTIAL);
 		
 		
 	}
 	
-	@Test(priority=4,description="User is trying to login with invalid password",retryAnalyzer=retry.Retry.class)
+	@Test(priority=4,description="User is trying to login with invalid password",dataProvider = "LoginData")
 	
 	public void invalidPasswordCredentials() throws IOException {
 			
@@ -89,14 +89,14 @@ public class LoginTest extends Base{
 			
 			String actualName =  loginPage.getName() ;
 			String expectedName = "7rmart supermarket";
-			Assert.assertEquals(actualName, expectedName, "User is able to login with invalid password");
+			Assert.assertEquals(actualName, expectedName, Constant.ERROR_MESSAGE_FOR_INVALID_PASSWORD_CREDENTIAL);
 			
 	}
 	
 	@DataProvider(name = "LoginData")
 	public Object[][] getDataFromDataProvider(){
 		
-		return new Object[][] { new Object[] {"invalid","admin"},new Object[] {"Test","admin"}};
+		return new Object[][] { new Object[] {"admin","invalid"},new Object[] {"admin","Test"}};
 		
 	}
  

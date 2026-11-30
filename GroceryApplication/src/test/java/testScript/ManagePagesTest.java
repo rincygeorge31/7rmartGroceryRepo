@@ -5,6 +5,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import mainProject.Base;
 import pages.HomePage;
 import pages.ManagePage;
@@ -43,7 +44,7 @@ public class ManagePagesTest extends Base {
 		lp.scrollToSave();
 		String actualbrowsertitle = lp.getURL();
 		String expectedtitle="https://groceryapp.uniqassosiates.com/admin/page/add";
-		Assert.assertEquals(actualbrowsertitle,expectedtitle, "ManagePage is not working");
+		Assert.assertEquals(actualbrowsertitle,expectedtitle, Constant.ERROR_MESSAGE_FOR_MANAGE_PAGE);
 		
 		
 		
@@ -74,7 +75,7 @@ public class ManagePagesTest extends Base {
 		    
 			String actualdetails= lp.getDetails();
 			
-			Assert.assertEquals(actualdetails, title,"Manage page search is not working");
+			Assert.assertEquals(actualdetails, title,Constant.ERROR_MESSAGE_FOR_MANAGE_PAGE_SEARCH);
 			
 	
 	}

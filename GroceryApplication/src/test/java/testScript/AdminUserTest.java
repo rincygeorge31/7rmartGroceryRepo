@@ -5,6 +5,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import mainProject.Base;
 import pages.AdminUserPage;
 import pages.HomePage;
@@ -44,7 +45,7 @@ public class AdminUserTest extends Base {
         adminPage.enterSave();
         
         Boolean displayedStaus = adminPage.alertBoxDisplayed();
-        Assert.assertTrue(displayedStaus,"unable to create the new user");
+        Assert.assertTrue(displayedStaus,Constant.ERROR_MESSAGE_FOR_USER);
         
         
 
@@ -76,7 +77,7 @@ public class AdminUserTest extends Base {
         
         String actualSearchResult = adminPage.getSearchResult();
         
-        Assert.assertEquals(actualSearchResult,searchUsername,"Search is not working properly");
+        Assert.assertEquals(actualSearchResult,searchUsername,Constant.ERROR_MESSAGE_FOR_USER_SEARCH);
         
 
     }

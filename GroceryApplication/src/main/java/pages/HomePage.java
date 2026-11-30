@@ -18,11 +18,11 @@ public class HomePage {
 	// Logout
 	@FindBy(linkText = "Admin")WebElement admin;
 	@FindBy(linkText = "Logout")WebElement logout;
-	// @FindBy(xpath ="//a[text()='More info ']//following::i[@class=' fa fa-users widget-stat-icon']")WebElement moreInfo;
 	@FindBy(xpath = "//div[@class='inner']//p[text()='Admin Users']/../following-sibling::a")WebElement moreInfoAdmin;
 	@FindBy(xpath = "/html/body/div/div[1]/section/div/div/div[8]/div/a")WebElement manageDeliveryMoreInfo;
 	@FindBy(xpath="//div[@class='content-wrapper']//following::p[text()='Manage Pages']//parent::div//parent::div[@class='small-box bg-info']//child::a[text()='More info ']")WebElement managPageMoreInfo;
-
+	@FindBy(xpath = "//b[text()='7rmart supermarket']")WebElement rmart;
+	
 	public HomePage clickAdmin() {
 		admin.click();
 		return this;
@@ -48,5 +48,11 @@ public class HomePage {
 	public void clickmanagPageMoreInfo() {
 		managPageMoreInfo.click();
 	}
+	
+	 public String getName() {
+		 String name= rmart.getText();
+		 return name ;
+		 
+	 }
 
 }

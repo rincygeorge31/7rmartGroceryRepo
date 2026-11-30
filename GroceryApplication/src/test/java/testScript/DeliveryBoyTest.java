@@ -5,6 +5,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import mainProject.Base;
 import pages.DeliveryboyPage;
 import pages.HomePage;
@@ -52,7 +53,7 @@ public class DeliveryBoyTest extends Base {
 		
 		boolean alertStatus =delivery.alertBoxDisplayed();
 		
-		Assert.assertTrue(alertStatus, "Unable to create new delivery boy details");
+		Assert.assertTrue(alertStatus, Constant.ERROR_MESSAGE_FOR_DELIVERY_PAGE);
 		
 		
 		
@@ -86,7 +87,7 @@ public class DeliveryBoyTest extends Base {
 		dp.enterSearchButton();
 		
 		String searchResult = dp.getSearchResult();
-		Assert.assertEquals(searchResult, deliveryName,"Admin is unable to search the delivery boy ");
+		Assert.assertEquals(searchResult, deliveryName, Constant.ERROR_MESSAGE_FOR_DELIVERY_SEARCH);
 		
 	}
 	

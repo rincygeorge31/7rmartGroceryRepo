@@ -1,6 +1,7 @@
 package utilities;
 
 
+import org.openqa.selenium.Alert;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -75,5 +76,23 @@ public class PageUtility {
 		draganddropref.dragAndDrop(dragelement, dropelement).build().perform();
 
 	}
+	
+	public Boolean elementDisplayed(WebElement element) {
+		return element.isDisplayed();
+	
+
+	}
+	
+	public Boolean dropdwonSelected(WebElement element) {
+		return element.isSelected();
+	
+
+	}
+	public Boolean buttonEnabled(WebElement element) {
+		return element.isSelected();
+	
+
+	}
+
 
 }

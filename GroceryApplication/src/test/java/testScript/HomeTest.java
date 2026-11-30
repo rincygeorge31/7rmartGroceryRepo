@@ -2,9 +2,10 @@ package testScript;
 
 import java.io.IOException;
 
-
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import mainProject.Base;
 import pages.HomePage;
 import pages.LoginPage;
@@ -26,6 +27,11 @@ public class HomeTest  extends Base {
 			HomePage home = new HomePage(driver);
 			home.clickAdmin();
 			home.clickLogout();
+			
+			String actualName = home.getName();
+			String expectedName = "7rmart supermarket";
+			
+			Assert.assertEquals(actualName, expectedName, Constant.ERROR_MESSAGE_FOR_LOGOUT);
 			
 		   
 

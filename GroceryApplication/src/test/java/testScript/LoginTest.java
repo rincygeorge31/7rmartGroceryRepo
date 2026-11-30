@@ -23,7 +23,7 @@ public class LoginTest extends Base{
 		
 		LoginPage loginPage = new LoginPage(driver);
 		
-		String loginUsername= ExcelUtility.readStringData(4, 0, "loginData");
+		String loginUsername= ExcelUtility.readStringData(0, 0, "loginData");
 		String loginPassword = ExcelUtility.readStringData(0, 1, "loginData");
 		
 		loginPage.enterUsername(loginUsername).enterPassword(loginPassword);

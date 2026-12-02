@@ -77,7 +77,11 @@ public class DeliveryboyPage {
 
 	public DeliveryboyPage saveButton() {
 		
-		pageutilityref.scrollToSave(deliverySaveButton);
+		//pageutilityref.scrollToElement();
+		JavascriptExecutor js = (JavascriptExecutor) driver;
+	    js.executeScript("window.scrollBy(0,350)");
+		//deliverySaveButton.click();	
+	    js.executeScript("arguments[0].click();", deliverySaveButton);
 		return this;
 		
 	}

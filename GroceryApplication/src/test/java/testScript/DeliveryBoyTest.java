@@ -46,8 +46,6 @@ public class DeliveryBoyTest extends Base {
 		
 		Assert.assertTrue(alertStatus, Constant.ERROR_MESSAGE_FOR_DELIVERY_PAGE);
 		
-		
-		
 
 }
 	

@@ -1,0 +1,31 @@
+# Maven build files
+target/
+
+# TestNG reports
+test-output/
+
+# Extent Reports
+extent-reports/
+
+# Screenshots
+OutputScreenShot/
+outputScreenShot/
+
+# Eclipse configuration
+.settings/
+.classpath
+.project
+
+# IntelliJ configuration
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Archive files
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db

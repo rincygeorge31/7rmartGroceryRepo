@@ -6,12 +6,8 @@
 	</listeners>
 	<parameter name="browsers" value="Chrome"></parameter>
 	<test thread-count="5" name="Test">
-		<classes>
-			<class name="testScript.DeliveryBoyTest">
-
-				<methods>
-					<include name="addNewDeliverBoyDetails"></include>
-				</methods>
+		<classes>		    
+			<class name="testScript.DeliveryBoyTest">				
 			</class>
 		</classes>
 	</test> <!--

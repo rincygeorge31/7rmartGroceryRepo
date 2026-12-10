@@ -19,7 +19,7 @@ public class DeliveryboyPage {
 
 	}
 
-	@FindBy(xpath = "//i[@class='fas fa-edit']//preceding::a[text()=' New']")WebElement newDeliveryboy;
+	@FindBy(xpath = "//a[text()=' New']")WebElement newDeliveryboy;
 	@FindBy(id = "name")WebElement deliveryboyName;
 	@FindBy(id = "email")WebElement deliveryboyEmail;
 	@FindBy(id = "phone")WebElement deliveryboyPhone;
@@ -75,12 +75,9 @@ public class DeliveryboyPage {
 	}
 
 
-	public DeliveryboyPage saveButton() {
-		
-		//pageutilityref.scrollToElement();
+	public DeliveryboyPage saveButton() {	
 		JavascriptExecutor js = (JavascriptExecutor) driver;
 	    js.executeScript("window.scrollBy(0,350)");
-		//deliverySaveButton.click();	
 	    js.executeScript("arguments[0].click();", deliverySaveButton);
 		return this;
 		

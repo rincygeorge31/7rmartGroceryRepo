@@ -1,12 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <parameter name="browsers" value="Chrome"/>
+<suite name="Failed suite [Grocery Application Regression Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="browsers" value="chrome"/>
   <listeners>
     <listener class-name="reportGeneration.Listeners"/>
   </listeners>
-  <test thread-count="5" name="Test(failed)">
+  <test thread-count="5" name="Regression Tests(failed)">
     <classes>
+      <class name="testScript.LoginTest">
+        <methods>
+          <include name="initialiseBrowser"/>
+          <include name="invalidusernameCredentials"/>
+          <include name="closeBrowser"/>
+          <include name="invalidPasswordCredentials"/>
+        </methods>
+      </class> <!-- testScript.LoginTest -->
+      <class name="testScript.ManagePagesTest">
+        <methods>
+          <include name="addNewManagePage"/>
+          <include name="initialiseBrowser"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- testScript.ManagePagesTest -->
       <class name="testScript.DeliveryBoyTest">
         <methods>
           <include name="initialiseBrowser"/>
@@ -15,5 +30,5 @@
         </methods>
       </class> <!-- testScript.DeliveryBoyTest -->
     </classes>
-  </test> <!-- Test(failed) -->
-</suite> <!-- Failed suite [Suite] -->
+  </test> <!-- Regression Tests(failed) -->
+</suite> <!-- Failed suite [Grocery Application Regression Suite] -->

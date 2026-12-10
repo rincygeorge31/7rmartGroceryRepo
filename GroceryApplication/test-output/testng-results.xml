@@ -1,58 +1,274 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="11" passed="7" failed="4" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-02T19:50:42 IST" name="Suite" finished-at="2026-12-02T19:50:51 IST" duration-ms="9334">
+  <suite started-at="2026-12-11T00:34:20 IST" name="Grocery Application Regression Suite" finished-at="2026-12-11T00:35:18 IST" duration-ms="58873">
     <groups>
+      <group name="smoke">
+        <method signature="LoginTest.validCredentials()[pri:1, instance:testScript.LoginTest@1a5a4e19]" name="validCredentials" class="testScript.LoginTest"/>
+        <method signature="LoginTest.invalidCredentials()[pri:2, instance:testScript.LoginTest@1a5a4e19]" name="invalidCredentials" class="testScript.LoginTest"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-12-02T19:50:42 IST" name="Test" finished-at="2026-12-02T19:50:51 IST" duration-ms="9334">
-      <class name="testScript.DeliveryBoyTest">
-        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.DeliveryBoyTest@13d73f29]" started-at="2026-12-02T19:50:42 IST" name="initialiseBrowser" finished-at="2026-12-02T19:50:44 IST" duration-ms="2369" status="PASS">
+    <test started-at="2026-12-11T00:34:20 IST" name="Regression Tests" finished-at="2026-12-11T00:35:18 IST" duration-ms="58873">
+      <class name="testScript.LoginTest">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:20 IST" name="initialiseBrowser" finished-at="2026-12-11T00:34:28 IST" duration-ms="8302" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Chrome]]>
+                <![CDATA[chrome]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialiseBrowser -->
-        <test-method signature="addNewDeliverBoyDetails()[pri:0, instance:testScript.DeliveryBoyTest@13d73f29]" started-at="2026-12-02T19:50:44 IST" name="addNewDeliverBoyDetails" description="Admin is adding new delivery user details" finished-at="2026-12-02T19:50:48 IST" duration-ms="3846" status="PASS">
+        <test-method signature="validCredentials()[pri:1, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:28 IST" name="validCredentials" description="User is trying to login with valid credentials" finished-at="2026-12-11T00:34:31 IST" duration-ms="2759" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- addNewDeliverBoyDetails -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.DeliveryBoyTest@13d73f29]" started-at="2026-12-02T19:50:48 IST" name="closeBrowser" finished-at="2026-12-02T19:50:48 IST" duration-ms="2" status="PASS">
+        </test-method> <!-- validCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:31 IST" name="closeBrowser" finished-at="2026-12-11T00:34:31 IST" duration-ms="4" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=addNewDeliverBoyDetails status=SUCCESS method=DeliveryBoyTest.addNewDeliverBoyDetails()[pri:0, instance:testScript.DeliveryBoyTest@13d73f29] output={null}]]]>
+                <![CDATA[[TestResult name=validCredentials status=SUCCESS method=LoginTest.validCredentials()[pri:1, instance:testScript.LoginTest@1a5a4e19] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.DeliveryBoyTest@13d73f29]" started-at="2026-12-02T19:50:48 IST" name="initialiseBrowser" finished-at="2026-12-02T19:50:50 IST" duration-ms="1436" status="PASS">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:31 IST" name="initialiseBrowser" finished-at="2026-12-11T00:34:33 IST" duration-ms="2065" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Chrome]]>
+                <![CDATA[chrome]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialiseBrowser -->
-        <test-method signature="searchUser()[pri:0, instance:testScript.DeliveryBoyTest@13d73f29]" started-at="2026-12-02T19:50:50 IST" name="searchUser" description=" Admin is searching the deliveryboy details" finished-at="2026-12-02T19:50:51 IST" duration-ms="1622" status="PASS">
+        <test-method signature="invalidCredentials()[pri:2, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:33 IST" name="invalidCredentials" description="User is trying to login with invalid credentials" finished-at="2026-12-11T00:34:33 IST" duration-ms="706" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- searchUser -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.DeliveryBoyTest@13d73f29]" started-at="2026-12-02T19:50:51 IST" name="closeBrowser" finished-at="2026-12-02T19:50:51 IST" duration-ms="1" status="PASS">
+        </test-method> <!-- invalidCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:33 IST" name="closeBrowser" finished-at="2026-12-11T00:34:33 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=searchUser status=SUCCESS method=DeliveryBoyTest.searchUser()[pri:0, instance:testScript.DeliveryBoyTest@13d73f29] output={null}]]]>
+                <![CDATA[[TestResult name=invalidCredentials status=SUCCESS method=LoginTest.invalidCredentials()[pri:2, instance:testScript.LoginTest@1a5a4e19] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method signature="invalidusernameCredentials(java.lang.String,java.lang.String)[pri:3, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:33 IST" name="invalidusernameCredentials" description="User is trying to login with invalid username" finished-at="2026-12-11T00:34:33 IST" duration-ms="0" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Cannot inject @Test annotated Method [invalidusernameCredentials] with [class java.lang.String, class java.lang.String].
+For more information on native dependency injection please refer to https://testng.org/#_dependency_injection]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Cannot inject @Test annotated Method [invalidusernameCredentials] with [class java.lang.String, class java.lang.String].
+For more information on native dependency injection please refer to https://testng.org/#_dependency_injection
+at org.testng.internal.Parameters.checkParameterTypes(Parameters.java:442)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:347)
+at org.testng.internal.Parameters.createParameters(Parameters.java:699)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:885)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:946)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidusernameCredentials -->
+        <test-method signature="invalidPasswordCredentials()[pri:4, instance:testScript.LoginTest@1a5a4e19]" started-at="2026-12-11T00:34:33 IST" name="invalidPasswordCredentials" description="User is trying to login with invalid password" data-provider="LoginData" finished-at="2026-12-11T00:34:34 IST" duration-ms="6" status="FAIL">
+          <exception class="org.testng.internal.reflect.MethodMatcherException">
+            <message>
+              <![CDATA[
+[public void testScript.LoginTest.invalidPasswordCredentials() throws java.io.IOException] has no parameters defined but was found to be using a data provider (either explicitly specified or inherited from class level annotation).
+Data provider mismatch
+Method: invalidPasswordCredentials([])
+Arguments: [(java.lang.String) admin,(java.lang.String) invalid]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.internal.reflect.MethodMatcherException: 
+[public void testScript.LoginTest.invalidPasswordCredentials() throws java.io.IOException] has no parameters defined but was found to be using a data provider (either explicitly specified or inherited from class level annotation).
+Data provider mismatch
+Method: invalidPasswordCredentials([])
+Arguments: [(java.lang.String) admin,(java.lang.String) invalid]
+at org.testng.internal.reflect.DataProviderMethodMatcher.getConformingArguments(DataProviderMethodMatcher.java:46)
+at org.testng.internal.Parameters.injectParameters(Parameters.java:915)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.internal.reflect.MethodMatcherException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidPasswordCredentials -->
+      </class> <!-- testScript.LoginTest -->
+      <class name="testScript.DeliveryBoyTest">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.DeliveryBoyTest@34129c78]" started-at="2026-12-11T00:34:51 IST" name="initialiseBrowser" finished-at="2026-12-11T00:34:54 IST" duration-ms="2715" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="addNewDeliverBoyDetails()[pri:0, instance:testScript.DeliveryBoyTest@34129c78]" started-at="2026-12-11T00:34:54 IST" name="addNewDeliverBoyDetails" description="Admin is adding new delivery user details" finished-at="2026-12-11T00:35:02 IST" duration-ms="8610" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='alert alert-success alert-dismissible']"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [943fc6cd3ceaa1de7f2b1a320df1063d, findElement {using=xpath, value=//div[@class='alert alert-success alert-dismissible']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:13616}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:13616/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 943fc6cd3ceaa1de7f2b1a320df1063d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='alert alert-success alert-dismissible']"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [943fc6cd3ceaa1de7f2b1a320df1063d, findElement {using=xpath, value=//div[@class='alert alert-success alert-dismissible']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:13616}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:13616/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 943fc6cd3ceaa1de7f2b1a320df1063d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy16.isDisplayed(Unknown Source)
+at pages.DeliveryboyPage.alertBoxDisplayed(DeliveryboyPage.java:87)
+at testScript.DeliveryBoyTest.addNewDeliverBoyDetails(DeliveryBoyTest.java:45)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewDeliverBoyDetails -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.DeliveryBoyTest@34129c78]" started-at="2026-12-11T00:35:02 IST" name="closeBrowser" finished-at="2026-12-11T00:35:02 IST" duration-ms="207" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addNewDeliverBoyDetails status=FAILURE method=DeliveryBoyTest.addNewDeliverBoyDetails()[pri:0, instance:testScript.DeliveryBoyTest@34129c78] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.DeliveryBoyTest@34129c78]" started-at="2026-12-11T00:35:02 IST" name="initialiseBrowser" finished-at="2026-12-11T00:35:06 IST" duration-ms="3566" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="searchUser()[pri:0, instance:testScript.DeliveryBoyTest@34129c78]" started-at="2026-12-11T00:35:06 IST" name="searchUser" description=" Admin is searching the deliveryboy details" finished-at="2026-12-11T00:35:08 IST" duration-ms="2276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchUser -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.DeliveryBoyTest@34129c78]" started-at="2026-12-11T00:35:08 IST" name="closeBrowser" finished-at="2026-12-11T00:35:08 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchUser status=SUCCESS method=DeliveryBoyTest.searchUser()[pri:0, instance:testScript.DeliveryBoyTest@34129c78] output={null}]]]>
               </value>
             </param>
           </params>
@@ -60,6 +276,183 @@
           </reporter-output>
         </test-method> <!-- closeBrowser -->
       </class> <!-- testScript.DeliveryBoyTest -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+      <class name="testScript.ManagePagesTest">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.ManagePagesTest@7d61eb55]" started-at="2026-12-11T00:35:08 IST" name="initialiseBrowser" finished-at="2026-12-11T00:35:10 IST" duration-ms="2022" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="addNewManagePage()[pri:0, instance:testScript.ManagePagesTest@7d61eb55]" started-at="2026-12-11T00:35:10 IST" name="addNewManagePage" finished-at="2026-12-11T00:35:13 IST" duration-ms="2933" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Unable to add data to ManagePage expected [https://groceryapp.uniqassosiates.com/admin/page/add] but found [https://groceryapp.uniqassosiates.com/admin/pages/add]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Unable to add data to ManagePage expected [https://groceryapp.uniqassosiates.com/admin/page/add] but found [https://groceryapp.uniqassosiates.com/admin/pages/add]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at testScript.ManagePagesTest.addNewManagePage(ManagePagesTest.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewManagePage -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.ManagePagesTest@7d61eb55]" started-at="2026-12-11T00:35:13 IST" name="closeBrowser" finished-at="2026-12-11T00:35:13 IST" duration-ms="158" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addNewManagePage status=FAILURE method=ManagePagesTest.addNewManagePage()[pri:0, instance:testScript.ManagePagesTest@7d61eb55] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.ManagePagesTest@7d61eb55]" started-at="2026-12-11T00:35:13 IST" name="initialiseBrowser" finished-at="2026-12-11T00:35:16 IST" duration-ms="2463" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="searchManagePage()[pri:0, instance:testScript.ManagePagesTest@7d61eb55]" started-at="2026-12-11T00:35:16 IST" name="searchManagePage" finished-at="2026-12-11T00:35:18 IST" duration-ms="2557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchManagePage -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.ManagePagesTest@7d61eb55]" started-at="2026-12-11T00:35:18 IST" name="closeBrowser" finished-at="2026-12-11T00:35:18 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchManagePage status=SUCCESS method=ManagePagesTest.searchManagePage()[pri:0, instance:testScript.ManagePagesTest@7d61eb55] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testScript.ManagePagesTest -->
+      <class name="testScript.HomeTest">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.HomeTest@17d919b6]" started-at="2026-12-11T00:34:34 IST" name="initialiseBrowser" finished-at="2026-12-11T00:34:36 IST" duration-ms="2118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="verifyWhetherTheUserAbleToSuccessfullyLogout()[pri:0, instance:testScript.HomeTest@17d919b6]" started-at="2026-12-11T00:34:36 IST" name="verifyWhetherTheUserAbleToSuccessfullyLogout" finished-at="2026-12-11T00:34:37 IST" duration-ms="1741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhetherTheUserAbleToSuccessfullyLogout -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.HomeTest@17d919b6]" started-at="2026-12-11T00:34:37 IST" name="closeBrowser" finished-at="2026-12-11T00:34:37 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWhetherTheUserAbleToSuccessfullyLogout status=SUCCESS method=HomeTest.verifyWhetherTheUserAbleToSuccessfullyLogout()[pri:0, instance:testScript.HomeTest@17d919b6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testScript.HomeTest -->
+      <class name="testScript.AdminUserTest">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.AdminUserTest@53f3bdbd]" started-at="2026-12-11T00:34:37 IST" name="initialiseBrowser" finished-at="2026-12-11T00:34:40 IST" duration-ms="2605" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="addNewUser()[pri:0, instance:testScript.AdminUserTest@53f3bdbd]" started-at="2026-12-11T00:34:40 IST" name="addNewUser" description="Admin is able to add new admin user" finished-at="2026-12-11T00:34:45 IST" duration-ms="4723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewUser -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.AdminUserTest@53f3bdbd]" started-at="2026-12-11T00:34:45 IST" name="closeBrowser" finished-at="2026-12-11T00:34:45 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addNewUser status=SUCCESS method=AdminUserTest.addNewUser()[pri:0, instance:testScript.AdminUserTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.AdminUserTest@53f3bdbd]" started-at="2026-12-11T00:34:45 IST" name="initialiseBrowser" finished-at="2026-12-11T00:34:47 IST" duration-ms="2410" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="searchUser()[pri:0, instance:testScript.AdminUserTest@53f3bdbd]" started-at="2026-12-11T00:34:47 IST" name="searchUser" description="Admin is able to search the admin user" finished-at="2026-12-11T00:34:51 IST" duration-ms="3720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchUser -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.AdminUserTest@53f3bdbd]" started-at="2026-12-11T00:34:51 IST" name="closeBrowser" finished-at="2026-12-11T00:34:51 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchUser status=SUCCESS method=AdminUserTest.searchUser()[pri:0, instance:testScript.AdminUserTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testScript.AdminUserTest -->
+    </test> <!-- Regression Tests -->
+  </suite> <!-- Grocery Application Regression Suite -->
 </testng-results>

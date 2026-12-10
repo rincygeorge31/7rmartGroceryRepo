@@ -8,12 +8,60 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Suite</th></tr>
-<tr><td><a href="#t0">Test</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">9,334</td><td></td><td></td></tr>
+<tr><th colspan="8">Grocery Application Regression Suite</th></tr>
+<tr><td><a href="#t0">Regression Tests</a></td><td class="num">7</td><td class="num">0</td><td class="num">0</td><td class="num attn">4</td><td class="num">58,873</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">testScript.DeliveryBoyTest</td><td><a href="#m0">addNewDeliverBoyDetails</a></td><td rowspan="1">1796221244955</td><td rowspan="1">3846</td></tr><tr class="passedeven"><td><a href="#m1">searchUser</a></td><td rowspan="1">1796221250251</td><td rowspan="1">1622</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Grocery Application Regression Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Regression Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">testScript.DeliveryBoyTest</td><td><a href="#m0">addNewDeliverBoyDetails</a></td><td rowspan="1">1796929494071</td><td rowspan="1">8610</td></tr><tr class="failedodd"><td rowspan="2">testScript.LoginTest</td><td><a href="#m1">invalidPasswordCredentials</a></td><td rowspan="1">1796929473994</td><td rowspan="1">6</td></tr><tr class="failedodd"><td><a href="#m2">invalidusernameCredentials</a></td><td rowspan="1">1796929473978</td><td rowspan="1">0</td></tr><tr class="failedeven"><td rowspan="1">testScript.ManagePagesTest</td><td><a href="#m3">addNewManagePage</a></td><td rowspan="1">1796929510767</td><td rowspan="1">2933</td></tr><tr><th colspan="4">Regression Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">testScript.AdminUserTest</td><td><a href="#m4">addNewUser</a></td><td rowspan="1">1796929480484</td><td rowspan="1">4723</td></tr><tr class="passedeven"><td><a href="#m5">searchUser</a></td><td rowspan="1">1796929487626</td><td rowspan="1">3720</td></tr><tr class="passedodd"><td rowspan="1">testScript.DeliveryBoyTest</td><td><a href="#m6">searchUser</a></td><td rowspan="1">1796929506466</td><td rowspan="1">2276</td></tr><tr class="passedeven"><td rowspan="1">testScript.HomeTest</td><td><a href="#m7">verifyWhetherTheUserAbleToSuccessfullyLogout</a></td><td rowspan="1">1796929476127</td><td rowspan="1">1741</td></tr><tr class="passedodd"><td rowspan="2">testScript.LoginTest</td><td><a href="#m8">invalidCredentials</a></td><td rowspan="1">1796929473264</td><td rowspan="1">706</td></tr><tr class="passedodd"><td><a href="#m9">validCredentials</a></td><td rowspan="1">1796929468410</td><td rowspan="1">2759</td></tr><tr class="passedeven"><td rowspan="1">testScript.ManagePagesTest</td><td><a href="#m10">searchManagePage</a></td><td rowspan="1">1796929516327</td><td rowspan="1">2557</td></tr></tbody>
 </table>
-<h2>Test</h2><h3 id="m0">testScript.DeliveryBoyTest#addNewDeliverBoyDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">testScript.DeliveryBoyTest#searchUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Regression Tests</h2><h3 id="m0">testScript.DeliveryBoyTest#addNewDeliverBoyDetails</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;alert alert-success alert-dismissible&apos;]&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [943fc6cd3ceaa1de7f2b1a320df1063d, findElement {using=xpath, value=//div[@class=&apos;alert alert-success alert-dismissible&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:13616}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:13616/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 943fc6cd3ceaa1de7f2b1a320df1063d
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.isDisplayed(Unknown Source)
+	at pages.DeliveryboyPage.alertBoxDisplayed(DeliveryboyPage.java:87)
+	at testScript.DeliveryBoyTest.addNewDeliverBoyDetails(DeliveryBoyTest.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">testScript.LoginTest#invalidPasswordCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.testng.internal.reflect.MethodMatcherException: 
+[public void testScript.LoginTest.invalidPasswordCredentials() throws java.io.IOException] has no parameters defined but was found to be using a data provider (either explicitly specified or inherited from class level annotation).
+Data provider mismatch
+Method: invalidPasswordCredentials([])
+Arguments: [(java.lang.String) admin,(java.lang.String) invalid]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 22 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">testScript.LoginTest#invalidusernameCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.testng.TestNGException: 
+Cannot inject @Test annotated Method [invalidusernameCredentials] with [class java.lang.String, class java.lang.String].
+For more information on native dependency injection please refer to https://testng.org/#_dependency_injection
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 26 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">testScript.ManagePagesTest#addNewManagePage</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Unable to add data to ManagePage expected [https://groceryapp.uniqassosiates.com/admin/page/add] but found [https://groceryapp.uniqassosiates.com/admin/pages/add]
+	at testScript.ManagePagesTest.addNewManagePage(ManagePagesTest.java:43)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">testScript.AdminUserTest#addNewUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">testScript.AdminUserTest#searchUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">testScript.DeliveryBoyTest#searchUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">testScript.HomeTest#verifyWhetherTheUserAbleToSuccessfullyLogout</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">testScript.LoginTest#invalidCredentials</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">testScript.LoginTest#validCredentials</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">testScript.ManagePagesTest#searchManagePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
